@@ -41,7 +41,7 @@ export default function CourierSettingsScreen() {
 
   return (
     <View style={[styles.root, { backgroundColor: theme.colors.background }]}>
-      <TopBar title="Courier Setup" onBack={safeBack} />
+      <TopBar title="Courier " onBack={safeBack} />
 
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
         <Text style={[styles.intro, { color: theme.colors.muted }]}>
@@ -173,7 +173,7 @@ export default function CourierSettingsScreen() {
           />
         </Card>
 
-        <Button title={saving ? 'Saving…' : 'Save Courier Setup'} onPress={() => { void save(); }} loading={saving} style={styles.saveBtn} />
+        <Button title={saving ? 'Saving…' : 'Save Courier '} onPress={() => { void save(); }} loading={saving} style={styles.saveBtn} />
       </ScrollView>
     </View>
   );

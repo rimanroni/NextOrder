@@ -129,7 +129,7 @@ export default function ProfileScreen() {
 
       <Text style={[styles.sectionTitle, { color: theme.colors.textStrong }]}>Manage</Text>
       <Card padded={false} style={styles.menuCard}>
-        <MenuRow icon={Truck} tone="green" label="Courier setup" value="Steadfast, Pathao & RedX" onPress={() => router.push('/settings/courier')} />
+        <MenuRow icon={Truck} tone="green" label="Courier" value="Steadfast, Pathao & RedX" onPress={() => router.push('/settings/courier')} />
         <MenuRow icon={Store} tone="blue" label="Switch store" value={`${stores.length} connected`} onPress={() => router.push('/store-selector')} />
         <MenuRow icon={ShoppingBag} tone="green" label="All orders" onPress={() => router.push('/(tabs)/orders')} />
         <MenuRow icon={Package} tone="amber" label="Inventory" onPress={() => router.push('/inventory')} />
