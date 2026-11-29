@@ -295,7 +295,7 @@ export default function OrderDetailScreen() {
               disabled={saving}
             />
             <Button
-              title={enabledCouriers.length ? 'Send Courier' : 'Courier Setup'}
+              title={enabledCouriers.length ? 'Send Courier' : 'Courier'}
               variant="primary"
               icon={Truck}
               onPress={openCourierModal}
